@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Amel ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ffb6cc,#f7c9e5,#d9c4ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    animation: naik 7s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes naik {
+    0% {transform:translateY(0) rotate(0);opacity:0}
+    20% {opacity:0.8}
+    100% {transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 430px;
+    min-height: 540px;
+    background: rgba(255,255,255,0.91);
+    border-radius: 28px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 15px 50px #c76b9b55;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide {
+    display: none;
+    animation: masuk .6s ease;
+}
+
+.slide.active {
+    display: block;
+}
+
+@keyframes masuk {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.emoji {
+    font-size: 75px;
+    margin-bottom: 20px;
+    animation: detak 1.5s infinite;
+}
+
+@keyframes detak {
+    50% {transform:scale(1.15)}
+}
+
+h1 {
+    color: #e84383;
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #d63384;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #666;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.highlight {
+    color: #e84383;
+    font-weight: bold;
+}
+
+button {
+    border: none;
+    padding: 13px 23px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+    margin: 7px 4px;
+}
+
+.next {
+    background: #e84383;
+    color: white;
+}
+
+.back {
+    background: #f3d9e7;
+    color: #bd4381;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+.progress {
+    width: 100%;
+    height: 6px;
+    background: #f5dce9;
+    border-radius: 10px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    width: 20%;
+    background: #e84383;
+    transition: .4s;
+}
+
+.choices {
+    margin-top: 15px;
+}
+
+.yes {
+    background: #e84383;
+    color: white;
+    width: 90%;
+}
+
+.no {
+    background: #eee;
+    color: #555;
+    width: 90%;
+}
+
+.small {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SLIDE 1 -->
+    <div class="slide active">
+        <div class="emoji">💌</div>
+        <h1>Hai, Amel...</h1>
+        <p>
+            Ada sesuatu yang ingin Ibnu sampaikan
+            kepada seseorang yang spesial.
+        </p>
+        <p>
+            Seseorang yang tanpa disadari
+            berhasil membuat hari-hari terasa lebih indah.
+        </p>
+        <button class="next" onclick="nextSlide()">
+            Buka Pesannya ❤️
+        </button>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+        <div class="emoji">🌷</div>
+        <h2>Untuk Amel</h2>
+        <p>
+            Aku nggak tahu sejak kapan perasaan ini muncul,
+            tapi semakin aku mengenal kamu,
+            semakin aku sadar kalau kamu adalah
+            seseorang yang istimewa.
+        </p>
+        <p>
+            Bahkan hal sederhana tentang kamu
+            bisa menjadi sesuatu yang menyenangkan
+            untuk diingat.
+        </p>
+        <button class="back" onclick="prevSlide()">Kembali</button>
+        <button class="next" onclick="nextSlide()">Lanjut 💗</button>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+        <div class="emoji">🥺❤️</div>
+        <h2>Ada yang Mau Aku Bilang</h2>
+        <p>
+            Amel, aku mau jujur...
+        </p>
+        <p>
+            <span class="highlight">
+            Aku sudah suka banget sama kamu.
+            </span>
+        </p>
+        <p>
+            Dan aku bersyukur bisa mengenal kamu.
+            Aku nggak berharap kamu harus langsung
+            membalas perasaanku.
+            Aku hanya ingin kamu tahu apa yang
+            selama ini ada di hatiku.
+        </p>
+        <button class="back" onclick="prevSlide()">Kembali</button>
+        <button class="next" onclick="nextSlide()">Masih Ada Lagi 💕</button>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide">
+        <div class="emoji">🌙</div>
+        <h2>Satu Harapanku...</h2>
+        <p>
+            Semoga kita bisa terus saling mengenal,
+            saling menghargai, dan berbagi cerita.
+        </p>
+        <p>
+            Aku nggak menjanjikan semuanya akan sempurna,
+            tapi aku ingin selalu menghargai setiap
+            kesempatan untuk mengenalmu.
+        </p>
+        <p class="highlight">
+            Terima kasih sudah hadir di cerita kecilku, Amel. ❤️
+        </p>
+        <button class="back" onclick="prevSlide()">Kembali</button>
+        <button class="next" onclick="nextSlide()">Jawaban Kamu 💌</button>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="slide">
+        <div class="emoji">💖</div>
+        <h1>Bagaimana, Amel?</h1>
+        <p>
+            Setelah membaca semua pesan dari Ibnu,
+            apa jawaban kamu?
+        </p>
+
+        <div class="choices">
+            <button class="yes" onclick="sendWA('suka')">
+                ❤️ Aku juga suka kamu!
+            </button>
+
+            <button class="no" onclick="sendWA('belum')">
+                💔 Maaf, aku belum bisa
+            </button>
+        </div>
+
+        <p class="small">
+            Apa pun jawabanmu, Ibnu akan menghargainya.
+        </p>
+
+        <button class="back" onclick="prevSlide()">
+            Baca Lagi
+        </button>
+    </div>
+
+    <div class="progress">
+        <div class="bar" id="bar"></div>
+    </div>
+
+    <p class="small" id="page">Slide 1 dari 5</p>
+
+</div>
+
+<script>
+let current = 0;
+
+const slides = document.querySelectorAll(".slide");
+const bar = document.getElementById("bar");
+const page = document.getElementById("page");
+
+function updateSlide() {
+    slides.forEach((slide, index) => {
+        slide.classList.toggle("active", index === current);
+    });
+
+    bar.style.width = ((current + 1) / slides.length * 100) + "%";
+    page.innerText = `Slide ${current + 1} dari ${slides.length}`;
+}
+
+function nextSlide() {
+    if (current < slides.length - 1) {
+        current++;
+        updateSlide();
+    }
+}
+
+function prevSlide() {
+    if (current > 0) {
+        current--;
+        updateSlide();
+    }
+}
+
+// GANTI NOMOR DENGAN NOMOR WHATSAPP IBNU
+const nomorIbnu = "628xxxxxxxxxx";
+
+function sendWA(jawaban) {
+    let pesan = "";
+
+    if (jawaban === "suka") {
+        pesan = `Hai Ibnu ❤️
+
+Aku sudah membaca semua pesan kamu.
+
+Jujur, aku senang banget kamu berani
+mengungkapkan perasaan kamu.
+
+Dan aku juga punya perasaan yang sama.
+Terima kasih sudah membuatku merasa spesial.
+
+Semoga kita bisa saling mengenal lebih dekat. 💗
+
+Dari Amel ❤️`;
+    } else {
+        pesan = `Hai Ibnu.
+
+Terima kasih sudah jujur dan berani
+mengungkapkan perasaan kamu.
+
+Aku menghargai semua kata-kata kamu.
+Tapi untuk sekarang, maaf aku belum bisa
+membalas perasaan kamu.
+
+Semoga kita tetap bisa saling menghargai
+dan berteman dengan baik.
+
+Dari Amel 🌷`;
+    }
+
+    const link = "https://wa.me/" + nomorIbnu +
+    "?text=" + encodeURIComponent(pesan);
+
+    window.open(link, "_blank");
+}
+
+// Animasi hati
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💕","💗","💖","🌸"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 450);
+
+updateSlide();
+</script>
+
+</body>
+</html>
